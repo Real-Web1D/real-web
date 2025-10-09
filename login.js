@@ -11,7 +11,7 @@
         console.log("email is correct");
   
 
-        if (pass==="Seiya_123"){
+     if (pass==="Seiya_123"){
       console.log("Your password is correct.");
       
       }else{

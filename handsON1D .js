@@ -1,30 +1,34 @@
-function signin(){
-     let name = document.getElementById("name").value;
-     let grade = document.getElementById("grade").value;
-       }
+function Checkmarks (){
+let name =document.getElementById("name");value
+let grade =document.getElementById("name");value
 
-     console.log(" You Entered the email : " +email );
-     console.log(" You entered the password : " + password );
+}if (grade >= 90 && grade <= 100){
+    console.log("Seiya Real name is correct");
+    Result.innerHTML = "Seiya real grade is PASSED";
+     Result.style.color="blue";
+     
+ }else if(grade >= 85 && grade >= 94){
+console.log ("Seiya Real name is correct");
+Result.innerHTML = "Seiya Real grade is PASSED";
+Result.style.color="blue";
 
-     if (email==="seiyareal37@gmail.com"){
-        console.log("email is correct");
-  
+ }else if(grade >= 75 && grade <= 85);{
+console.log ("Seiya Real name is correct");
+Result.innerHTML = "Seiya Real grade is PASSED";
+Result.style.color="blue";
 
-        if (pass==="Seiya_123"){
-      console.log("Your password is correct.");
-      
-      }else{
-        console.assert;log(" email is inccorect.");
-        document.getElementById("error-asg").innerText = "Your email is incoorect.";
-
-   
-         console.log("Your password is incorrect.");
-         document.getElementById("error").innerHTML = "Your password is incorrect.";
-
-
-
-       }
+ }if(grade >= 0 && grade <= 70);{
+console.log("Seiya Real name is correct");
+Result.innerHTML = "Seiya Real grade is PASSED";
+Result.style.color="red";
 
 
 
-     }
+
+ }
+
+
+
+
+
+
