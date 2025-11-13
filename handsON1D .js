@@ -54,4 +54,3 @@ result.style.color="Green";
 
 }
 }
-
